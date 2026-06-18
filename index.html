@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyothika Portfolio Hub</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <h2>Jyothika<span>Hub</span></h2>
+        </div>
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#todo">To-Do</a></li>
+
+                <li><a href="#products">Products</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button id="themeToggle">
+            <i class="fas fa-moon"></i>
+        </button>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Hi, I'm <span>Jyothika</span>
+            </h1>
+
+            <h3 id="typing-text">
+                MCA Student & Web Developer
+            </h3>
+
+            <p>
+                Passionate about Web Development,
+                Data Analytics, Python Programming,
+                and creating modern web applications.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="jyothika.jpeg"
+            alt="Developer">
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <p>
+                    I am an MCA student with strong
+                    interest in Web Development,
+                    JavaScript, Python, and Data Analytics.
+                </p>
+
+                <p>
+                    I enjoy building interactive websites,
+                    dashboards, productivity applications,
+                    and solving real-world problems through technology.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section class="skills" id="skills">
+
+        <h2 class="section-title">
+            My Skills
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Data Analytics</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>SQL</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section class="projects" id="projects">
+
+        <h2 class="section-title">
+            My Projects
+        </h2>
+
+        <div class="project-container">
+
+            <!-- Project 1 -->
+
+            <div class="project-card">
+
+                <h3>
+                    Basics of Web Development
+                </h3>
+
+                <p>
+                    Educational website explaining
+                    HTML, CSS, and JavaScript with
+                    interactive elements, tables,
+                    images, and links.
+                </p>
+
+                <span>
+                    HTML | CSS | JavaScript
+                </span>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="project-card">
+
+                <h3>
+                    Online Course Registration System
+                </h3>
+
+                <p>
+                    Responsive registration platform
+                    featuring forms, validations,
+                    course selection, and a dynamic
+                    To-Do List.
+                </p>
+
+                <span>
+                    HTML | CSS | JavaScript
+                </span>
+
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="project-card">
+
+                <h3>
+                    Weather Dashboard & Quiz App
+                </h3>
+
+                <p>
+                    Real-time weather dashboard
+                    integrated with APIs and a
+                    JavaScript quiz application
+                    with score tracking.
+                </p>
+
+                <span>
+                    JavaScript | API | CSS
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TODO APP ================= -->
+
+    <section class="todo-section" id="todo">
+
+        <h2 class="section-title">
+            Smart To-Do Manager
+        </h2>
+
+        <div class="todo-container">
+
+            <div class="todo-input">
+
+                <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter Task">
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products" id="products">
+
+        <h2 class="section-title">
+            Product Listing
+        </h2>
+
+        <div class="filter-container">
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="Programming">
+                    Programming
+                </option>
+
+                <option value="Analytics">
+                    Analytics
+                </option>
+
+                <option value="Web">
+                    Web Development
+                </option>
+
+            </select>
+
+            <select id="sortOption">
+
+                <option value="default">
+                    Sort By
+                </option>
+
+                <option value="price">
+                    Price
+                </option>
+
+                <option value="rating">
+                    Rating
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="productContainer"
+        class="product-grid">
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">
+            Contact Me
+        </h2>
+
+        <form id="contactForm">
+
+            <input
+            type="text"
+            id="name"
+            placeholder="Your Name">
+
+            <input
+            type="email"
+            id="email"
+            placeholder="Your Email">
+
+            <textarea
+            id="message"
+            rows="5"
+            placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <div id="formMessage"></div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+        </div>
+
+        <p>
+            © 2026 Jyothika Portfolio Hub.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- ================= JS ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
